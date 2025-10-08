@@ -1,0 +1,109 @@
+
+    * { box-sizing: border-box; }
+    body {
+      background: linear-gradient(to right, #283e51, #485563);
+      font-family: Arial, sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+   body {
+  font-family: Arial, sans-serif;
+  background:
+    linear-gradient(to right, rgba(30,144,255,0.7), rgba(245,175,25,0.7)),
+    url('charusat\ logo.png') center center / cover no-repeat fixed;
+}
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #1b1b1b;
+      padding: 15px;
+      gap: 15px;
+    }
+    header nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 5px 10px;
+    }
+    header nav ul li a:hover {
+      background: rgba(255,255,255,0.2);
+      border-radius: 5px;
+    }
+    .form-box {
+      max-width: 400px;
+      
+      background: rgba(0,0,0,0.8);
+      margin: 40px auto;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    .form-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #27ae60;
+    }
+    .input-group {
+      margin-bottom: 15px;
+    }
+    .input-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #27ae60;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2ecc71;
+    }
+    .extra-links {
+      text-align: center;
+      margin-top: 15px;
+    }
+    .extra-links label {
+      color: #3498db;
+      cursor: pointer;
+    }
+    .extra-links a {
+      color: #3498db;
+      text-decoration: none;
+    }
+    .extra-links a:hover {
+      text-decoration: underline;
+    }
+    /* toggle style */
+    #toggle:checked ~ .signup-form {
+      display: block;
+    }
+    #toggle:checked ~ .login-form {
+      display: none;
+    }
+    .signup-form {
+      display: none;
+    }
+    footer {
+      text-align: center;
+      background: #111;
+      color: #fff;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  
